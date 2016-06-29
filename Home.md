@@ -14,7 +14,7 @@
 * Install Github Desktop or other git tools
 * Use Robot Builder to generate code framework
 * Deploy and test code on the robot
-* Develop a complete list of simple commands for Sirius
+* Develop a complete list of [[Simple Commands|simple-commands]] for Sirius
 * Develop a list of advanced commands for Sirius
 * Integrate Vision processing into Sirius
 
